@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>القهوة — سَمَر</title>
+<meta name="theme-color" content="#17110C">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts/markazi.css">
+<link rel="stylesheet" href="assets/fonts/plex.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav scrolled" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1"/><circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="1" opacity=".55"/><circle cx="20" cy="20" r="5.5" fill="currentColor"/></svg></span>
+      <span class="brand__type">سَمَر<span class="brand__sub" dir="ltr">SAMAR</span></span>
+    </a>
+    <nav class="nav__links" aria-label="التنقل الرئيسي">
+      <a href="shop.html">القهوة</a><a href="index.html#roast">التحميص</a><a href="index.html#sub">الاشتراك</a><a href="index.html#about">عنّا</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="cartbtn" data-cart-open aria-label="فتح السلة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 7h12l-1.2 12.2a1 1 0 0 1-1 .8H8.2a1 1 0 0 1-1-.8L6 7Z"/><path d="M9.2 9V6.4a2.8 2.8 0 0 1 5.6 0V9"/></svg>
+        <span class="cartbtn__n" data-cart-count>0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <a href="shop.html">القهوة</a><a href="index.html#roast">التحميص</a><a href="index.html#sub">الاشتراك</a><a href="index.html#about">عنّا</a>
+  <div class="menu__foot">القاهرة · التوصيل لكل المحافظات</div>
+</div>
+
+<main class="page">
+  <nav class="crumbs" aria-label="مسار التنقل">
+    <a href="index.html">الرئيسية</a><span aria-hidden="true">/</span><a href="shop.html">القهوة</a><span aria-hidden="true">/</span><span id="crumbName">—</span>
+  </nav>
+
+  <section class="pdp">
+    <div class="pdp__grid">
+      <div class="pdp__media">
+        <span class="pdp__badge" id="pdpBadge"></span>
+        <img id="pdpImg" src="assets/img/p1.jpg" alt="">
+      </div>
+
+      <div class="pdp__info">
+        <h1 class="pdp__title" id="pdpName">—</h1>
+        <p class="pdp__notes" id="pdpNotes"></p>
+        <p class="pdp__price"><span id="pdpPrice">—</span> <small>شامل الضريبة · 250 جم</small></p>
+        <p class="pdp__desc" id="pdpDesc"></p>
+
+        <div class="opt">
+          <p class="opt__label">الطحن</p>
+          <div class="opt__row" id="grindRow">
+            <button class="opt__btn on" data-grind="حبوب كاملة">حبوب كاملة</button>
+            <button class="opt__btn" data-grind="V60 / فلتر">V60 / فلتر</button>
+            <button class="opt__btn" data-grind="إسبريسو">إسبريسو</button>
+            <button class="opt__btn" data-grind="تركي">تركي</button>
+          </div>
+        </div>
+
+        <div class="opt">
+          <p class="opt__label">الوزن</p>
+          <div class="opt__row" id="weightRow">
+            <button class="opt__btn on" data-weight="250">250 جم</button>
+            <button class="opt__btn" data-weight="500">500 جم <span style="color:var(--brass)">−10%</span></button>
+            <button class="opt__btn" data-weight="1000">1 كجم <span style="color:var(--brass)">−15%</span></button>
+          </div>
+        </div>
+
+        <div class="buy">
+          <div class="qty">
+            <button id="qMinus" aria-label="تقليل">−</button><span id="qVal">1</span><button id="qPlus" aria-label="زيادة">+</button>
+          </div>
+          <button class="btn btn--solid" id="addBtn">أضف للسلة</button>
+        </div>
+
+        <div class="acc">
+          <details open>
+            <summary>التحميص والتاريخ</summary>
+            <p id="pdpRoast">—</p>
+          </details>
+          <details>
+            <summary>الشحن والتوصيل</summary>
+            <p>توصيل داخل القاهرة والجيزة في 24–48 ساعة، وباقي المحافظات 2–4 أيام عمل. الشحن مجاناً للطلبات فوق 500 ج.م.</p>
+          </details>
+          <details>
+            <summary>الاسترجاع</summary>
+            <p>لو الكيس اتفتح ومش عاجبك، كلّمنا خلال 7 أيام وهنستبدله بكيس تاني من نفس السعر.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="related">
+    <h2>قد يعجبك كمان</h2>
+    <div class="grid" id="relatedGrid"></div>
+  </section>
+</main>
+
+<div class="stickybuy" id="stickyBuy">
+  <div class="stickybuy__p"><span id="stickyPrice">—</span><small id="stickyMeta">250 جم · حبوب كاملة</small></div>
+  <button class="btn btn--solid" id="stickyAdd">أضف للسلة</button>
+</div>
+
+<footer class="foot">
+  <div class="foot__top">
+    <div class="foot__brand"><span class="brand__type brand__type--foot">سَمَر</span><p>محمصة قهوة مختصة<br>القاهرة، مصر</p></div>
+    <div class="foot__col"><h4>المتجر</h4><a href="shop.html">كل القهوة</a><a href="index.html#sub">الاشتراك</a><a href="index.html#roast">درجات التحميص</a></div>
+    <div class="foot__col"><h4>المساعدة</h4><a href="#">الشحن والتوصيل</a><a href="#">الاسترجاع</a><a href="#">تواصل معنا</a></div>
+    <div class="foot__col"><h4>تابعنا</h4><a href="#">إنستجرام</a><a href="#">فيسبوك</a></div>
+  </div>
+  <div class="foot__bottom"><span>© 2026 سَمَر. متجر تجريبي للعرض فقط.</span><span>صُنع في القاهرة</span></div>
+</footer>
+
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="سلة التسوق">
+  <header class="drawer__head"><h3>السلة <span data-cart-count class="drawer__n">0</span></h3><button class="drawer__close" data-cart-close aria-label="إغلاق السلة">✕</button></header>
+  <div class="drawer__body" id="drawerBody"></div>
+  <footer class="drawer__foot">
+    <div class="drawer__row"><span>الإجمالي</span><span id="cartTotal">0 ج.م</span></div>
+    <p class="drawer__note">الشحن يُحسب عند التأكيد · نسخة تجريبية، لا يتم أي دفع</p>
+    <button class="btn btn--solid btn--full" id="checkoutBtn">إتمام الطلب</button>
+  </footer>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/app.js"></script>
+<script>
+const EXTRA = {
+  ethiopia:{ desc:'من مزرعة يرقاتشيف على ارتفاع 2000 متر. معالجة غسيل كاملة، وتحميص فاتح بيحافظ على حمضية الخوخ وعبير الياسمين. اتحضّر كـ V60 بيدي كوب خفيف ونضيف.', roast:'تحميص فاتح — دفعة 12 ديسمبر. الأفضل استخدامه خلال 6 أسابيع من تاريخ التحميص.' },
+  brazil:{ desc:'من منطقة سيرادو مينيرو، معالجة طبيعية. تحميص غامق بيدي جسم تقيل وشوكولاتة داكنة، ومثالي مع الحليب أو كـ espresso يومي.', roast:'تحميص غامق — دفعة 12 ديسمبر. الأفضل استخدامه خلال 8 أسابيع من تاريخ التحميص.' },
+  yemen:{ desc:'حبوب حرازي قديمة الطراز، معالجة طبيعية على أسطح مرتفعة. نوتات كاكاو وتمر وقرفة، وتحميص وسط بيدي حلاوة طويلة في الفم.', roast:'تحميص وسط — دفعة 10 ديسمبر. كمية محدودة لهذا الشهر.' },
+  house:{ desc:'خلطتنا اليومية: 60% برازيل و40% إثيوبيا. وسط في التحميص، عسل وبرتقال ولوز، وبتنفع لكل أدوات التحضير تقريباً.', roast:'تحميص وسط — دفعة 12 ديسمبر. الأفضل استخدامه خلال 6 أسابيع من تاريخ التحميص.' }
+};
+const id = new URLSearchParams(location.search).get('p') || 'ethiopia';
+const P = PRODUCTS.find(x=>x.id===id) || PRODUCTS[0];
+const X = EXTRA[P.id];
+let grind='حبوب كاملة', weight=250, qty=1;
+const mult = w => w===500?.9:w===1000?.85:1;
+const priceNow = () => Math.round(P.price*(weight/250)*mult(weight));
+
+document.getElementById('pdpImg').src=P.img;
+document.getElementById('pdpImg').alt=P.name;
+document.getElementById('pdpName').textContent=P.name;
+document.getElementById('pdpNotes').textContent=P.notes;
+document.getElementById('pdpBadge').textContent=P.badge||'';
+document.getElementById('pdpDesc').textContent=X.desc;
+document.getElementById('pdpRoast').textContent=X.roast;
+document.getElementById('crumbName').textContent=P.name;
+document.title = P.name+' — سَمَر';
+
+function sync(){
+  document.getElementById('pdpPrice').textContent=money(priceNow());
+  document.getElementById('qVal').textContent=qty;
+  document.getElementById('stickyPrice').textContent=money(priceNow());
+  document.getElementById('stickyMeta').textContent=`${weight} جم · ${grind}`;
+}
+document.querySelectorAll('#grindRow .opt__btn').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('#grindRow .opt__btn').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on'); grind=b.dataset.grind; sync();
+}));
+document.querySelectorAll('#weightRow .opt__btn').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('#weightRow .opt__btn').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on'); weight=+b.dataset.weight; sync();
+}));
+document.getElementById('qPlus').addEventListener('click',()=>{qty++;sync();});
+document.getElementById('qMinus').addEventListener('click',()=>{if(qty>1)qty--;sync();});
+function add(){
+  addToCart(P.id, qty, grind);
+  toast(`تمت إضافة ${P.name} · ${weight} جم`);
+}
+document.getElementById('addBtn').addEventListener('click', add);
+document.getElementById('stickyAdd').addEventListener('click', add);
+
+document.getElementById('relatedGrid').innerHTML = PRODUCTS.filter(p=>p.id!==P.id).slice(0,3).map(card).join('');
+document.querySelectorAll('#relatedGrid .reveal').forEach(el=>el.classList.add('in'));
+
+/* sticky bar appears after the main add button scrolls out */
+const sb=document.getElementById('stickyBuy'), addBtn=document.getElementById('addBtn');
+new IntersectionObserver(es=>{ es.forEach(e=>sb.classList.toggle('on', !e.isIntersecting && e.boundingClientRect.top<0)); },{threshold:0}).observe(addBtn);
+
+sync();
+</script>
+</body>
+</html>

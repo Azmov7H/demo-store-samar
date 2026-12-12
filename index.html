@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>سَمَر — محمصة قهوة مختصة</title>
+<meta name="description" content="سَمَر محمصة قهوة مختصة في القاهرة. حبوب أحادية المنشأ تُحمّص أسبوعياً بكميات صغيرة، وتُطحن عند الطلب.">
+<meta name="theme-color" content="#17110C">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Markazi_Text/arabic-1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/markazi.css">
+<link rel="stylesheet" href="assets/fonts/plex.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav nav--over" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="index.html" aria-label="سَمَر الصفحة الرئيسية">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1"/><circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="1" opacity=".55"/><circle cx="20" cy="20" r="5.5" fill="currentColor"/></svg>
+      </span>
+      <span class="brand__type">سَمَر<span class="brand__sub" dir="ltr">SAMAR</span></span>
+    </a>
+
+    <nav class="nav__links" aria-label="التنقل الرئيسي">
+      <a href="shop.html">القهوة</a>
+      <a href="index.html#roast">التحميص</a>
+      <a href="index.html#sub">الاشتراك</a>
+      <a href="index.html#about">عنّا</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="cartbtn" data-cart-open aria-label="فتح السلة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 7h12l-1.2 12.2a1 1 0 0 1-1 .8H8.2a1 1 0 0 1-1-.8L6 7Z"/><path d="M9.2 9V6.4a2.8 2.8 0 0 1 5.6 0V9"/></svg>
+        <span class="cartbtn__n" data-cart-count>0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <a href="shop.html">القهوة</a>
+  <a href="index.html#roast">التحميص</a>
+  <a href="index.html#sub">الاشتراك</a>
+  <a href="index.html#about">عنّا</a>
+  <div class="menu__foot">القاهرة · التوصيل لكل المحافظات</div>
+</div>
+
+<main>
+  <section class="hero">
+    <div class="hero__media">
+      <img src="assets/img/hero.jpg" alt="كيس قهوة سَمَر على حجر داكن مع حبوب محمصة ودلة نحاسية" fetchpriority="high">
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="steam" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="hero__panel">
+      <p class="kicker reveal">محمصة مختصة · القاهرة</p>
+      <h1 class="hero__title reveal">قهوة تُحمّص<br><em>على مهل</em></h1>
+      <p class="hero__lede reveal">حبوب أحادية المنشأ من إثيوبيا واليمن والبرازيل. نُحمّص كل أسبوع بكميات صغيرة، ونطحن لك عند الطلب، عشان الكوب يوصلك وهو في قوته.</p>
+      <div class="hero__cta reveal">
+        <a class="btn btn--solid" href="shop.html">تسوّق القهوة</a>
+        <a class="btn btn--ghost" href="#roast">اعرف التحميص</a>
+      </div>
+      <div class="hero__meta reveal">
+        <span>تحميص هذا الأسبوع</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span>12 ديسمبر</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>إثيوبيا</span><span>·</span><span>اليمن</span><span>·</span><span>البرازيل</span><span>·</span><span>كولومبيا</span><span>·</span><span>تحميص أسبوعي</span><span>·</span><span>طحن عند الطلب</span><span>·</span>
+      <span>إثيوبيا</span><span>·</span><span>اليمن</span><span>·</span><span>البرازيل</span><span>·</span><span>كولومبيا</span><span>·</span><span>تحميص أسبوعي</span><span>·</span><span>طحن عند الطلب</span><span>·</span>
+    </div>
+  </div>
+
+  <section class="philo" id="about">
+    <div class="philo__intro reveal">
+      <p class="kicker">فلسفتنا</p>
+      <h2>ثلاثة قرارات صغيرة<br>بتفرق في الكوب</h2>
+    </div>
+    <div class="philo__grid">
+      <article class="philo__item reveal">
+        <span class="philo__n">01</span>
+        <h3>حبوب أحادية المنشأ</h3>
+        <p>مش خلطات مجهولة. كل كيس مكتوب عليه المزرعة والارتفاع وطريقة المعالجة، عشان تعرف بالظبط إيه اللي في فنجانك.</p>
+      </article>
+      <article class="philo__item reveal">
+        <span class="philo__n">02</span>
+        <h3>تحميص بكميات صغيرة</h3>
+        <p>من 8 لـ 12 كيلو في الدفعة. بنحمّص كل أسبوع، وبنكتب تاريخ التحميص على الكيس مش تاريخ الصلاحية بس.</p>
+      </article>
+      <article class="philo__item reveal">
+        <span class="philo__n">03</span>
+        <h3>طحن عند الطلب</h3>
+        <p>سيبها حبوب، أو قول لنا أداتك (V60، إسبريسو، تركي، فرنش برس) ونطحنها على المقاس المناسب لها.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="shelf" id="products">
+    <div class="shelf__head">
+      <h2 class="reveal">على الرفّ دلوقتي</h2>
+      <a class="linkarrow reveal" href="shop.html">كل القهوة <span aria-hidden="true">←</span></a>
+    </div>
+    <div class="grid" id="productGrid"></div>
+  </section>
+
+  <section class="roast" id="roast">
+    <div class="roast__inner">
+      <div class="roast__copy reveal">
+        <p class="kicker">درجة التحميص</p>
+        <h2>التحميص مش رقم.<br>ده طعم.</h2>
+        <p>الفاتح بيحافظ على حمضية الفاكهة والزهور. الوسط بيجمع بين الحلاوة والتوازن. الغامق بيدي جسم وشوكولاتة وقدرة على تحمّل الحليب.</p>
+        <p class="roast__hint">اسحب المؤشر وشوف إيه اللي بيتغير في الكوب.</p>
+      </div>
+      <div class="roast__dial reveal">
+        <div class="dial">
+          <div class="dial__labels"><span>فاتح</span><span>وسط</span><span>غامق</span></div>
+          <input class="dial__range" id="roastRange" type="range" min="0" max="2" step="1" value="1" aria-label="درجة التحميص">
+          <div class="dial__bar"><i id="dialFill"></i></div>
+          <div class="dial__out">
+            <p class="dial__title" id="dialTitle">وسط</p>
+            <p class="dial__text" id="dialText">حلاوة متوازنة مع حمضية خفيفة. مناسب لكل أدوات التحضير تقريباً.</p>
+            <ul class="dial__notes" id="dialNotes"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sub" id="sub">
+    <div class="sub__rings" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="sub__copy reveal">
+      <p class="kicker kicker--light">اشتراك شهري</p>
+      <h2>قهوتك بتوصلك<br>قبل ما تخلص</h2>
+      <p>كيس 250 جم كل أسبوعين أو كل شهر، تحميص طازج، وخصم 10% على كل كيس. تقدر توقف أو تغيّر النوع في أي وقت.</p>
+      <form class="sub__form" onsubmit="return false">
+        <input type="email" placeholder="بريدك الإلكتروني" aria-label="البريد الإلكتروني" required>
+        <button class="btn btn--solid" type="submit">أشترك</button>
+      </form>
+      <p class="sub__fine">ده متجر تجريبي — مفيش اشتراك حقيقي ولا دفع.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__top">
+    <div class="foot__brand">
+      <span class="brand__type brand__type--foot">سَمَر</span>
+      <p>محمصة قهوة مختصة<br>القاهرة، مصر</p>
+    </div>
+    <div class="foot__col">
+      <h4>المتجر</h4>
+      <a href="shop.html">كل القهوة</a>
+      <a href="index.html#sub">الاشتراك</a>
+      <a href="index.html#roast">درجات التحميص</a>
+    </div>
+    <div class="foot__col">
+      <h4>المساعدة</h4>
+      <a href="#">الشحن والتوصيل</a>
+      <a href="#">الاسترجاع</a>
+      <a href="#">تواصل معنا</a>
+    </div>
+    <div class="foot__col">
+      <h4>تابعنا</h4>
+      <a href="#">إنستجرام</a>
+      <a href="#">فيسبوك</a>
+    </div>
+  </div>
+  <div class="foot__bottom">
+    <span>© 2026 سَمَر. متجر تجريبي للعرض فقط.</span>
+    <span>صُنع في القاهرة</span>
+  </div>
+</footer>
+
+<!-- cart -->
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="سلة التسوق">
+  <header class="drawer__head">
+    <h3>السلة <span data-cart-count class="drawer__n">0</span></h3>
+    <button class="drawer__close" data-cart-close aria-label="إغلاق السلة">✕</button>
+  </header>
+  <div class="drawer__body" id="drawerBody"></div>
+  <footer class="drawer__foot">
+    <div class="drawer__row"><span>الإجمالي</span><span id="cartTotal">0 ج.م</span></div>
+    <p class="drawer__note">الشحن يُحسب عند التأكيد · نسخة تجريبية، لا يتم أي دفع</p>
+    <button class="btn btn--solid btn--full" id="checkoutBtn">إتمام الطلب</button>
+  </footer>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

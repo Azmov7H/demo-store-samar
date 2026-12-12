@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>القهوة — سَمَر</title>
+<meta name="description" content="كل قهوة سَمَر المتاحة دلوقتي: إثيوبيا، اليمن، البرازيل، وخلطة البيت.">
+<meta name="theme-color" content="#17110C">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts/markazi.css">
+<link rel="stylesheet" href="assets/fonts/plex.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav scrolled" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1"/><circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="1" opacity=".55"/><circle cx="20" cy="20" r="5.5" fill="currentColor"/></svg></span>
+      <span class="brand__type">سَمَر<span class="brand__sub" dir="ltr">SAMAR</span></span>
+    </a>
+    <nav class="nav__links" aria-label="التنقل الرئيسي">
+      <a href="shop.html" aria-current="page">القهوة</a>
+      <a href="index.html#roast">التحميص</a>
+      <a href="index.html#sub">الاشتراك</a>
+      <a href="index.html#about">عنّا</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="cartbtn" data-cart-open aria-label="فتح السلة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 7h12l-1.2 12.2a1 1 0 0 1-1 .8H8.2a1 1 0 0 1-1-.8L6 7Z"/><path d="M9.2 9V6.4a2.8 2.8 0 0 1 5.6 0V9"/></svg>
+        <span class="cartbtn__n" data-cart-count>0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <a href="shop.html">القهوة</a><a href="index.html#roast">التحميص</a><a href="index.html#sub">الاشتراك</a><a href="index.html#about">عنّا</a>
+  <div class="menu__foot">القاهرة · التوصيل لكل المحافظات</div>
+</div>
+
+<main class="page">
+  <header class="pagehead">
+    <p class="kicker">المتجر</p>
+    <h1>رفّ القهوة</h1>
+    <p class="pagehead__lede">أربع حبوب متاحة دلوقتي. كلها محمّصة الأسبوع ده، وتاريخ التحميص مطبوع على الكيس.</p>
+  </header>
+
+  <div class="filters" role="tablist" aria-label="تصفية حسب التحميص">
+    <button class="chip on" data-filter="all" role="tab" aria-selected="true">الكل</button>
+    <button class="chip" data-filter="فاتح" role="tab" aria-selected="false">فاتح</button>
+    <button class="chip" data-filter="وسط" role="tab" aria-selected="false">وسط</button>
+    <button class="chip" data-filter="غامق" role="tab" aria-selected="false">غامق</button>
+  </div>
+
+  <div class="grid grid--shop" id="shopGrid"></div>
+
+  <section class="note">
+    <div>
+      <h2>مش عارف تختار؟</h2>
+      <p>لو بتحب القهوة بحليب، ابدأ بالبرازيل أو خلطة البيت. لو بتشربها سادة وبتحب الفاكهة، إثيوبيا هي البداية الصح.</p>
+    </div>
+    <a class="btn btn--ghost" href="product.html?p=ethiopia">شوف إثيوبيا</a>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__top">
+    <div class="foot__brand"><span class="brand__type brand__type--foot">سَمَر</span><p>محمصة قهوة مختصة<br>القاهرة، مصر</p></div>
+    <div class="foot__col"><h4>المتجر</h4><a href="shop.html">كل القهوة</a><a href="index.html#sub">الاشتراك</a><a href="index.html#roast">درجات التحميص</a></div>
+    <div class="foot__col"><h4>المساعدة</h4><a href="#">الشحن والتوصيل</a><a href="#">الاسترجاع</a><a href="#">تواصل معنا</a></div>
+    <div class="foot__col"><h4>تابعنا</h4><a href="#">إنستجرام</a><a href="#">فيسبوك</a></div>
+  </div>
+  <div class="foot__bottom"><span>© 2026 سَمَر. متجر تجريبي للعرض فقط.</span><span>صُنع في القاهرة</span></div>
+</footer>
+
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="سلة التسوق">
+  <header class="drawer__head"><h3>السلة <span data-cart-count class="drawer__n">0</span></h3><button class="drawer__close" data-cart-close aria-label="إغلاق السلة">✕</button></header>
+  <div class="drawer__body" id="drawerBody"></div>
+  <footer class="drawer__foot">
+    <div class="drawer__row"><span>الإجمالي</span><span id="cartTotal">0 ج.م</span></div>
+    <p class="drawer__note">الشحن يُحسب عند التأكيد · نسخة تجريبية، لا يتم أي دفع</p>
+    <button class="btn btn--solid btn--full" id="checkoutBtn">إتمام الطلب</button>
+  </footer>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/app.js"></script>
+<script>
+const sg = document.getElementById('shopGrid');
+function render(f='all'){
+  const list = f==='all' ? PRODUCTS : PRODUCTS.filter(p=>p.roast===f);
+  sg.innerHTML = list.map(card).join('');
+  sg.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
+}
+render();
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
+  document.querySelectorAll('.chip').forEach(x=>{x.classList.remove('on');x.setAttribute('aria-selected','false');});
+  c.classList.add('on'); c.setAttribute('aria-selected','true');
+  render(c.dataset.filter);
+}));
+</script>
+</body>
+</html>
